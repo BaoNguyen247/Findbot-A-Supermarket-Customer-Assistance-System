@@ -1,0 +1,5 @@
+2025-08-24 16:18:24,637 - root - DEBUG - Input directory: /home/bao/SimplicityStudio/v5_workspace/findbot_v2_dev2_dev/config/tflite
+2025-08-24 16:18:24,637 - root - DEBUG - Output directory: /tmp/apack_mvp_compiler18194757400277148665/output
+2025-08-24 16:18:24,638 - root - DEBUG - Part Number: efr32mg26b510f3200im68
+2025-08-24 16:18:24,638 - root - DEBUG - Found tflite file: /home/bao/SimplicityStudio/v5_workspace/findbot_v2_dev2_dev/config/tflite/findbot_colab_train.tflite
+2025-08-24 16:18:24,639 - root - DEBUG - Board platform selected: efr32

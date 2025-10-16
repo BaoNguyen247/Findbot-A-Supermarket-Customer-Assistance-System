@@ -1,0 +1,4 @@
+flask==2.3.2
+appwrite==10.1.0rc1
+paho-mqtt==1.6.1
+python-dotenv==1.0.1
